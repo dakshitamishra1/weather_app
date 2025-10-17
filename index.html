@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weatherly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon"   type="image/png" href="assets/weather.png">
+</head>
+
+<body>
+  <header>
+    <div class="app-container" role="banner">
+      <h1 class="title">🌤️ Weatherly</h1>
+      <form class="search-box" aria-label="Search for city" onsubmit="return false;">
+        <input type="text" id="cityInput" placeholder="Enter city name..." aria-label="City name" />
+        <button id="searchBtn" type="button" aria-label="Search">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="container" aria-live="polite">
+      <div class="weather-container">
+        <div class="temp">
+          <p>Temperature : --</p>
+        </div>
+        <div class="time_location">
+          <p>City</p>
+          <p>Time - Day Date</p>
+        </div>
+        <div class="condition">
+          <p>
+            <img src="weather_icon.png" alt="Weather Icon" />
+          </p>
+          <p>Condition</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
